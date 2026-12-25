@@ -68,6 +68,10 @@ def detect_subdir(filename, mimetype=None):
 def index():
     return send_from_directory(BASE_DIR, "index.html")
 
+@app.route("/icono.png")
+def icono():
+    return send_from_directory(BASE_DIR, "icono.png")
+
 @app.route("/api/projects")
 def list_projects():
     try:
