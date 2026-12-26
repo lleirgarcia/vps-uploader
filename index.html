@@ -322,7 +322,7 @@ main {
   border-radius: 10px;
   position: fixed;
   left: 50%;
-  bottom: 40px;
+  bottom: calc(40px + var(--marquesina-vps, 0px)); /* encima de la franja de sesiones */
   transform: translateX(-50%) translateY(20px);
   background: var(--surface);
   border: 1px solid var(--green);
@@ -1061,5 +1061,6 @@ function copyPath(el) {
   copyText(path).then(() => showToast(`Copiado: ${path}`)).catch(() => {});
 }
 </script>
+<script src="https://vps.tail31a1fc.ts.net:3443/marquesina-proyecto.js" data-proyecto="vps-uploader" async></script>
 </body>
 </html>

@@ -64,6 +64,8 @@ Tipos detectados (primero por MIME type del navegador — desambigua `.webm` aud
 - `audio`: webm, ogg, mp3, wav, m4a, opus, aac, flac
 - `other`: cualquier otra extensión
 
+**Sesiones de Claude**: abajo sale una franja con las sesiones de Claude abiertas en este proyecto; pulsar una abre su consola sin salir de aquí. La sirve dev-dashboard: aquí solo se incluye, y con el panel caído la web va igual.
+
 ## Grabación de audio y transcripción
 
 - La web tiene una sección **Grabar audio** (MediaRecorder). Al parar, la grabación se añade a la lista de subida como un archivo más. Requiere contexto seguro (HTTPS o localhost) para que el navegador permita el micrófono; en el VPS se accede vía Tailscale Serve: `https://vps.tail31a1fc.ts.net:8443` (para quitarlo: `tailscale serve --https=8443 off`).
